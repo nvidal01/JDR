@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Denerim — Affrontement sur les docks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stain stain-a"></div>
+  <div class="stain stain-b"></div>
+
+  <header>
+    <img class="sigil" src="assets/lore/embleme.webp" alt="Emblème héraldique">
+    <div class="eyebrow">DENERIM · CHRONIQUES DU PORT</div>
+    <h1>Affrontement sur les docks</h1>
+    <p>Un récit de fer, de sang et d’eau noire</p>
+  </header>
+
+  <nav>
+    <button class="tab active" data-view="game">Combat</button>
+    <button class="tab" data-view="journal">Chronique</button>
+    <button class="tab" data-view="admin">Registre</button>
+    <button id="restart" class="reset" type="button">Recommencer</button>
+  </nav>
+
+  <main>
+  <section id="gameView">
+    <div id="intro" class="intro">
+      <div class="ribbon">DENERIM · LES DOCKS</div>
+      <img class="intro-art" src="assets/scenes/port_denerim.webp" alt="Le vieux port de Denerim sous un ciel d’orage">
+      <h2>Le port sous la menace</h2>
+      <p>Sous un ciel de plomb, les docks de Denerim s’agitent : les entrepôts aux toits rouges bordent des quais détrempés, les coques craquent sur leurs amarres et les pontons oscillent au rythme des vagues noires. Des cris percent la brume des ruelles — quelque chose a franchi le portail avec les voyageurs.</p>
+      <p>Raclissa reprend péniblement ses esprits, les membres lourds et les réflexes engourdis par la traversée. Sa masse en main et son bouclier levé, elle voit deux abominations fondre sur elle, tandis qu’au ponton voisin, l’archère elfe Silal tente de retenir une troisième créature.</p>
+      <div class="lore-strip">
+        <img src="assets/lore/cavalier.webp" alt="Illustration légendaire du cavalier">
+        <div>
+          <b>Une vieille légende du royaume</b>
+          <p>Les récits des anciens parlent de cavaliers surgissant au cœur des tempêtes. Sur les quais de Denerim, les marins jurent que ces apparitions n’ont rien d’un simple conte.</p>
+        </div>
+      </div>
+      <div class="intro-controls">
+        <label for="playerName">Nom du joueur
+          <input id="playerName" type="text" maxlength="32" placeholder="Votre nom" autocomplete="off">
+        </label>
+        <button id="begin" class="primary" type="button">Entrer dans l’aventure</button>
+      </div>
+      <p class="note">Épreuves de caractéristiques (Force, Constitution, Sagesse, Charisme, Intelligence ou Dextérité) : réussite si le jet de D20 est strictement inférieur au score de la caractéristique.</p>
+    </div>
+
+      <div id="battle" class="hidden">
+        <div class="battle-grid">
+          <aside class="leftcol">
+            <div class="ally-card">
+              <div class="card-title"><span>➶</span><h3>Silal</h3></div>
+              <img class="ally-art" src="assets/scenes/silal_archer.png" alt="Silal, archer elfe">
+              <p id="silalStatus">Silal est aux prises avec une troisième abomination sur le ponton voisin.</p>
+              <div class="bar ally"><i id="silalBar"></i></div>
+              <small>Archerie · soutien à distance</small>
+            </div>
+            <div class="status-card">
+              <div class="card-title"><span>◈</span><h3>État du combat</h3></div>
+              <div id="combatFlags" class="flags"></div>
+            </div>
+          </aside>
+
+          <div class="maincol">
+  <article class="scene-panel">
+    <div class="scene-top">
+      <span id="phase">CHOIX DE POSTURE</span>
+      <span id="round">ROUND 1</span>
+    </div>
+    <div class="scene-art" id="sceneArt">
+      <div class="art-caption">DENERIM · LES DOCKS</div>
+    </div>
+    <p id="narrative" class="narrative"></p>
+    <h2 id="sceneTitle">Raclissa choisit sa posture avant l’assaut</h2>
+    <div id="notice" class="notice hidden"></div>
+  </article>
+
+            <section id="actionOutcomeScreen" class="outcome-screen hidden">
+              <div class="outcome-header">
+                <span id="outcomeBadge" class="outcome-badge">RÉSULTAT D’ACTION</span>
+                <span id="outcomeRollMeta" class="outcome-meta"></span>
+              </div>
+              <h3 id="outcomeTitle">Résultat de l’action</h3>
+              <p id="outcomeText" class="outcome-text"></p>
+              <div id="outcomeButtons" class="action-grid"></div>
+            </section>
+
+            <section id="actionsSection" class="actions">
+              <div class="section-heading">
+                <h3>À vous de jouer</h3>
+                <span id="actionHint">Choisissez une action (1–9 ou Espace)</span>
+              </div>
+              <div id="actionButtons" class="action-grid"></div>
+            </section>
+
+            <section id="resultPanel" class="result-panel hidden">
+              <h3>Fin du chapitre</h3>
+              <p id="resultText"></p>
+            </section>
+          </div>
+
+          <aside class="rightcol">
+            <div class="character-card">
+              <div class="card-title"><span>✦</span><h3>Raclissa</h3></div>
+              <div class="health-line"><span>Vitalité</span><b id="hpLabel">5 / 5 PV</b></div>
+              <div class="bar"><i id="hpBar"></i></div>
+              <div class="attributes" id="attributes"></div>
+              <div class="equipment">
+                <b>Arme</b><span>Masse d’arme · 24 + D20</span>
+                <b>Posture</b><span id="postureLabel">À choisir</span>
+                <b>Réflexe de guerrière</b><span id="rerollLabel">Disponible · relancer un dé</span>
+                <b>Rage orque</b><span id="rageLabel">Disponible · 3 rounds</span>
+              </div>
+            </div>
+
+            <div class="enemy-card">
+              <div class="card-title"><span>☠</span><h3>Abominations</h3></div>
+              <div id="enemyList"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="journalView" class="hidden">
+      <div class="journal-panel">
+        <h2>Chronique de l’affrontement</h2>
+        <div id="journal"></div>
+      </div>
+    </section>
+
+    <section id="adminView" class="hidden">
+      <div class="admin-panel">
+        <h2>Registre du combat</h2>
+        <p class="note">Historique détaillé des descriptions, jets de dés, dégâts et choix.</p>
+        <div id="summary"></div>
+        <button class="primary" id="export" type="button">Exporter la partie (JSON)</button>
+        <button id="print" type="button">Imprimer / PDF</button>
+        <div id="adminLog"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/combat.js"></script>
+</body>
+</html>
