@@ -22,25 +22,25 @@ const RULES = {
 };
 
 const SCENE_IMG = {
-  combat: 'assets/scenes/raclissa_combat.png',
-  firstScene: 'assets/scenes/attaque_abominations.png',
-  enemyTurn: 'assets/scenes/battle.png',
-  waterAfterCollapse: 'assets/scenes/Fight_in_water.png',
-  collapse: 'assets/scenes/Docks_collapsing.png',
-  protects: 'assets/scenes/Raclissa_protects.png',
-  attackSuccess: 'assets/scenes/Raclissa_attack_succeed.png',
-  holding: 'assets/scenes/Raclissa_holding_abo.png',
-  finalStrikeFirst: 'assets/scenes/final_strike.png',
-  finalStrikeSecond: 'assets/scenes/final_strike2.png',
-  raclissaEnd: 'assets/scenes/raclissa_end.png',
-  allAbosDeadEnd: 'assets/scenes/raclissa_end2.png',
-  waterVictory: 'assets/scenes/victory.png',
-  orcRage: 'assets/scenes/orc_rage.png',
-  orcTaunt: 'assets/scenes/orc_taunt.png',
-  pushWater: 'assets/scenes/foe_water.png',
-  foeInWater: 'assets/scenes/foe_water2.png',
-  lastAbomination: 'assets/scenes/fight_scene.png',
-  fleeing: 'assets/scenes/fleeing.png'
+  combat: 'raclissa_combat.png',
+  firstScene: 'attaque_abominations.png',
+  enemyTurn: 'battle.png',
+  waterAfterCollapse: 'Fight_in_water.png',
+  collapse: 'Docks_collapsing.png',
+  protects: 'Raclissa_protects.png',
+  attackSuccess: 'Raclissa_attack_succeed.png',
+  holding: 'Raclissa_holding_abo.png',
+  finalStrikeFirst: 'final_strike.png',
+  finalStrikeSecond: 'final_strike2.png',
+  raclissaEnd: 'raclissa_end.png',
+  allAbosDeadEnd: 'raclissa_end2.png',
+  waterVictory: 'victory.png',
+  orcRage: 'orc_rage.png',
+  orcTaunt: 'orc_taunt.png',
+  pushWater: 'foe_water.png',
+  foeInWater: 'foe_water2.png',
+  lastAbomination: 'fight_scene.png',
+  fleeing: 'fleeing.png'
 };
 
 const BEATS = [
