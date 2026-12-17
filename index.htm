@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Denerim — Affrontement sur les docks</title>
+  <title>Dénérim — L'Affrontement sur les docks</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -15,9 +15,10 @@
 
   <header>
     <img class="sigil" src="embleme.webp" alt="Emblème héraldique">
-    <div class="eyebrow">DENERIM · CHRONIQUES DU PORT</div>
+    <div class="eyebrow">DENERIM · L'ENQUETE DE GUNTA</div>
     <h1>Affrontement sur les docks</h1>
-    <p>Un récit de fer, de sang et d’eau noire</p>
+    <p>La guerriere orque, rempart face aux assauts démoniaques</p>
+    <button id="restart" class="reset" type="button">Recommencer</button>
   </header>
 
   <nav>
@@ -30,24 +31,24 @@
   <section id="gameView">
     <div id="intro" class="intro">
       <div class="ribbon">DENERIM · LES DOCKS</div>
-      <img class="intro-art" src="port_denerim.webp" alt="Le vieux port de Denerim sous un ciel d’orage">
+      <img class="intro-art" src="port_denerim.webp" alt="Le vieux port de Dénérim et son animation du dimanche">
       <h2>Le port sous la menace</h2>
       <p>Sous un ciel de plomb, les docks de Denerim s’agitent : les entrepôts aux toits rouges bordent des quais détrempés, les coques craquent sur leurs amarres et les pontons oscillent au rythme des vagues noires. Des cris percent la brume des ruelles — quelque chose a franchi le portail avec les voyageurs.</p>
       <p>Raclissa reprend péniblement ses esprits, les membres lourds et les réflexes engourdis par la traversée. Sa masse en main et son bouclier levé, elle voit deux abominations fondre sur elle, tandis qu’au ponton voisin, l’archère elfe Silal tente de retenir une troisième créature.</p>
       <div class="lore-strip">
         <img src="cavalier.webp" alt="Illustration légendaire du cavalier">
         <div>
-          <b>Une vieille légende du royaume</b>
-          <p>Les récits des anciens parlent de cavaliers surgissant au cœur des tempêtes. Sur les quais de Denerim, les marins jurent que ces apparitions n’ont rien d’un simple conte.</p>
+          <b>Le domaine des esprits et des démons</b>
+          <p>l'Immatériel (the Fade) est le royaume des rêves, de la magie et des esprits — un plan instable et en perpétuelle mutation où les mortels se rendent en dormant.</p>
         </div>
       </div>
       <div class="intro-controls">
         <label for="playerName">Nom du joueur
           <input id="playerName" type="text" maxlength="32" placeholder="Votre nom" autocomplete="off">
         </label>
-        <button id="begin" class="primary" type="button">Entrer dans l’aventure</button>
+        <button id="begin" class="primary" type="button">Commencer l’aventure</button>
       </div>
-      <p class="note">Épreuves de caractéristiques (Force, Constitution, Sagesse, Charisme, Intelligence ou Dextérité) : réussite si le jet de D20 est strictement inférieur au score de la caractéristique.</p>
+      <p class="note">Rappel: les épreuves de Force, Constitution, Sagesse, Charisme, Intelligence ou Dextérité, sont réussites si le jet de D20 est strictement inférieur au score de la caractéristique.</p>
     </div>
 
       <div id="battle" class="hidden">
@@ -55,10 +56,10 @@
           <aside class="leftcol">
             <div class="ally-card">
               <div class="card-title"><span>➶</span><h3>Silal</h3></div>
-              <img class="ally-art" src="silal_archer.png" alt="Silal, archer elfe">
-              <p id="silalStatus">Silal est aux prises avec une troisième abomination sur le ponton voisin.</p>
+              <img class="ally-art" src="silal_archer.png" alt="Silal, la suceuse des bois">
+              <p id="silalStatus">Silal participe au combat à distance.</p>
               <div class="bar ally"><i id="silalBar"></i></div>
-              <small>Archerie · soutien à distance</small>
+              <small>Archerie</small>
             </div>
             <div class="status-card">
               <div class="card-title"><span>◈</span><h3>État du combat</h3></div>
@@ -69,14 +70,14 @@
           <div class="maincol">
   <article class="scene-panel">
     <div class="scene-top">
-      <span id="phase">CHOIX DE POSTURE</span>
+      <span id="phase">CHOIX DE LA POSTURE</span>
       <span id="round">ROUND 1</span>
     </div>
     <div class="scene-art" id="sceneArt">
       <div class="art-caption">DENERIM · LES DOCKS</div>
     </div>
     <p id="narrative" class="narrative"></p>
-    <h2 id="sceneTitle">Raclissa choisit sa posture avant l’assaut</h2>
+    <h2 id="sceneTitle">Raclissa choisit la posture qu'elle va adopter pendant l’assaut</h2>
     <div id="notice" class="notice hidden"></div>
   </article>
 
@@ -93,7 +94,7 @@
             <section id="actionsSection" class="actions">
               <div class="section-heading">
                 <h3>À vous de jouer</h3>
-                <span id="actionHint">Choisissez une action (1–9 ou Espace)</span>
+                <span id="actionHint">Choisissez une action</span>
               </div>
               <div id="actionButtons" class="action-grid"></div>
             </section>
@@ -119,7 +120,7 @@
             </div>
 
             <div class="enemy-card">
-              <div class="card-title"><span>☠</span><h3>Abominations</h3></div>
+              <div class="card-title"><span>☠</span><h3>Abominations démoniaques</h3></div>
               <div id="enemyList"></div>
             </div>
           </aside>
