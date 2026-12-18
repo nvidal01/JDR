@@ -443,7 +443,7 @@ function posture() {
   S.phase = 'posture';
   clearNotice();
   story(
-    'Raclissa plante ses bottes sur les planches humides et jauge les deux silhouettes qui avancent vers elle. Son corps est encore engourdi par le portail : il lui faut choisir comment répartir ses forces avant que l’orage n’éclate pleinement.',
+    'Raclissa plante ses bottes sur les planches humides et jauge les abominations qui se tiennent devant elle. Son corps est encore engourdi par le portail : il lui faut choisir comment répartir ses forces avant que l’assaut commence.',
     'Raclissa choisit la posture à adopter pendant l’assaut',
     'CHOIX DE POSTURE',
     SCENE_IMG.firstScene
