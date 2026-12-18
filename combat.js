@@ -307,7 +307,7 @@ function render() {
   $('silalStatus').textContent = S.silal.hp <= 0
     ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Du coin de l’oeil, Raclissa voit Silal essuyer une frappe terrible avant de tomber, inconsciente, sur les docks. Satisfaite, Abomination III se tourne alors vers Raclissa.`
     : S.silal.status === 'combat'
-      ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle esquive les assauts de la troisième abomination sur le ponton voisin, cherchant une ouverture pour tirer.`
+      ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle tient tête à la troisième abomination, cherchant une ouverture pour tirer.`
       : S.silal.status === 'air'
         ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle est remontée sur les docks et cherche une ligne de tir.`
         : S.silal.status === 'fallen'
@@ -337,7 +337,7 @@ function finish(text, endSceneImg = null, subtitle = 'Fin de l’aventure') {
   hideOutcome();
   $('actionsSection').classList.add('hidden');
 
-  const bardText = `Votre aventure épique sur les docks de Denerim a été consignée par un barde renommé dans les chroniques du royaume — Veuillez télécharger l’enregistrement de la partie et me l’envoyer.`;
+  const bardText = `Votre aventure épique sur les docks de Denerim a été consignée par un barde renommé dans les chroniques du royaume — Veuillez télécharger l’enregistrement de la partie dans l’onglet Registre et me l’envoyer.`;
   log('Fin du chapitre', `${text} (${bardText})`);
 
   document.querySelector('.scene-panel').classList.add('finished-light');
@@ -451,7 +451,7 @@ function posture() {
   buttons([
     {
       title: 'Posture défensive',
-      sub: 'Armure +6 · Raclissa serre son bouclier contre elle; elle pourra encaisser plus facilement les assauts mais le combat durera plus longtemps.',
+      sub: 'Armure +6 · Raclissa serre son bouclier contre elle; elle pourra encaisser plus facilement les assauts de ses adversaires, mais le combat durera plus longtemps.',
       run: () => {
         S.posture = 'defensive';
         S.hero.armor = 42;
@@ -461,7 +461,7 @@ function posture() {
     },
     {
       title: 'Posture offensive',
-      sub: `+${RULES.offensiveBonus} aux dégâts d’attaque · Raclissa est plus souple sur ses appuis et se tient prête a un comabt plus agressif, réduisant son endurance.`,
+      sub: `+${RULES.offensiveBonus} aux dégâts d’attaque · Raclissa est plus souple sur ses appuis et se tient prête à un combat plus agressif, réduisant son endurance.`,
       run: () => {
         S.posture = 'offensive';
         S.hero.armor = 36;
@@ -476,7 +476,7 @@ function posture() {
 function tensionBuildUp() {
   S.phase = 'tension';
   clearNotice();
-  const text = 'L’instant s’étire. Les amarres des bateaux alentours grincent, les cris des dernières mouettes qui s’arrachent aux toits et la sensation des docks qui vibrent sous ses bottes. Elle entend les cris étouffés des passants qui fuient à la vue des esprits. Il va falloir faire vite. Son souffle reste court depuis le passage du portail, et la compétition endiablée dans l’arène de Dénérim dans la matinée lui a laissé des séquelles. Déterminée, elle rassemble pourtant ses forces, tandis que les silhouettes difformes des abominations se raidissent avant l’assaut.';
+  const text = 'L’instant s’étire. Les amarres des bateaux alentours grincent, les cris des dernières mouettes qui s’arrachent aux toits et la sensation des docks qui vibrent sous ses bottes. Raclissa entend les cris étouffés des passants qui fuient à la vue des esprits. Il va falloir faire vite. Son souffle reste court depuis le passage du portail, et la compétition endiablée dans l’arène de Dénérim dans la matinée lui a laissé des séquelles. Déterminée, elle rassemble pourtant ses forces, tandis que les silhouettes difformes des abominations se raidissent avant l’assaut.';
   log('Montée de la tension', text);
   story(text, 'La tension monte', 'LE CALME AVANT LA TEMPETE', SCENE_IMG.firstScene);
   buttons([{
@@ -577,7 +577,7 @@ function heroTurn(overrideImg = null) {
     opts.push({ title: 'Déchaîner la rage orque', sub: rageSub, run: rage });
   }
   if (foe('A3').alive && foe('A3').location === 'silal' && !S.flags.attracted && S.silal.hp > 0) {
-    opts.push({ title: 'Attirer la troisième abomination', sub: 'Elle abandonne Silal et se tourne vers Raclissa', run: attractThird });
+    opts.push({ title: 'Attirer la troisième abomination', sub: 'L’abomination abandonne Silal et se focalise sur Raclissa', run: attractThird });
   }
   if (canRaclissaHoldForSilal()) {
     const holdDamage = S.silal.attackDamage + RULES.holdSilalDamageBonus;
@@ -587,7 +587,7 @@ function heroTurn(overrideImg = null) {
       run: chooseBlockTarget
     });
   }
-  opts.push({ title: 'Fuir', sub: 'Au bord de la syncope, Raclissa renonce, laisse tomber sa masse et s’échappe du combat en courant sur les quais, laissant les créatures derrière elle', run: flee });
+  opts.push({ title: 'Fuir', sub: 'Raclissa renonce, laisse tomber sa masse et s’échappe du combat, laissant les créatures derrière elle', run: flee });
 
   buttons(opts);
   render();
@@ -1050,7 +1050,7 @@ function endEnemyRound() {
       const shot = rollAgainstArmor('Silal', S.silal.attackDamage, e);
       S.flags.silalSupportUsed = true;
       const silalMsg = shot.hit
-        ? `Silal trouve une ouverture, décoche une flèche perforante (${shot.summary}) et inflige ${shot.dmg} PV à ${e.name}.`
+        ? `Silal trouve une ouverture, décoche une flèche perforante (${shot.summary}) à ${e.name}.`
         : `Silal peine à trouver une ouverture, décoche une flèche (${shot.summary}) sans entamer ${e.name}.`;
       log('Attaque de Silal', silalMsg, { target: e.id, damage: shot.dmg, roll: shot.total, armor: shot.armor });
       queueTurnNotice(silalMsg);
@@ -1070,10 +1070,10 @@ function rage() {
   const atkBonus = heroAttackDamageBonus();
 
   const text = S.posture === 'offensive'
-    ? `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc qui fige ses opposants. Déjà en posture offensive (+${RULES.offensiveBonus} dégâts), la rage orque lui offre plus de résistance (+${RULES.rageArmorBonus} armure → Armure ${newArmor}) pendant 3 rounds.`
+    ? `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc figeant ses opposants. Déjà en posture offensive (+${RULES.offensiveBonus} dégâts), la rage orque lui offre plus de résistance (+${RULES.rageArmorBonus} armure → Armure ${newArmor}) pendant 3 rounds.`
     : S.posture === 'defensive'
-      ? `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc qui fige ses opposants. Déjà en posture défensive (Armure ${newArmor}), elle ajoute la férocité de la rage orque (+${RULES.rageBonus} dégâts d’attaque) pendant 3 rounds.`
-      : `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc qui fige ses opposants. Son armure passe à ${newArmor} et ses frappes gagnent +${RULES.rageBonus} dégâts d’attaque pendant 3 rounds.`;
+      ? `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc figeant ses opposants. Déjà en posture défensive (Armure ${newArmor}), elle ajoute la férocité de la rage orque (+${RULES.rageBonus} dégâts d’attaque) pendant 3 rounds.`
+      : `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc figeant ses opposants. Son armure passe à ${newArmor} et ses frappes gagnent +${RULES.rageBonus} dégâts d’attaque pendant 3 rounds.`;
 
   log('Rage orque', text);
   story(text, 'Raclissa libère sa rage orque', 'RAGE ORQUE', SCENE_IMG.orcRage);
@@ -1161,7 +1161,7 @@ function flee() {
   alive().forEach(e => e.location = 'silal');
   log('Fuite', 'Raclissa fuit les docks. Silal reste seule face aux créatures.');
   finish(
-    'Raclissa décide de battre en retraite et s’éloigne des docks en furie, laissant Silal seule face aux abominations.',
+    'Au bord de la syncope, Raclissa décide de battre en retraite et s’éloigne des docks en furie, délaissant les abominations.',
     SCENE_IMG.fleeing,
     'Raclissa prend la fuite loin des docks'
   );
