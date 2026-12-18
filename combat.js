@@ -44,21 +44,19 @@ const SCENE_IMG = {
 };
 
 const BEATS = [
-  'Raclissa se releve: elle vient de traverser le portail et se retrouve face a Silal, qui esquisse un leger sourire. L’elfe est blessee a l’epaule. Raclissa n’a pas besoin de se retourner pour comprendre la tension qui l’entoure. Elle sent l’odeur de chair pourrie characteristiques des Abominations, creatures sournoises de l’immateriel. Raclissa se releve et fait face a ses opposants.', 
-  'L’instant s’etire. Les amarres des bateaux alentours grincent, les cris des derniers mouettes qui s’arrachent aux toits et la sensation des docks qui vibrent sous ses bottes. Elle entend les cris etouffes des passants qui fuient a la vue des esprits. Il va falloir faire vite. Son souffle reste court depuis le passage du portail et la competition endiablee dans l’arene de Denerim dans la matinee lui a laisse des sequelles. Determinee, elle rassemble pourtant ses forces, tandis que les silhouettes difformes des abominations se raidissent avant l’assaut.',
-  'Soudain, une des abominations se projete en avant, toutes griffes dehors. Raclissa n’avait pas anticipe une telle vitesse. La créature est deja sur elle lorsque Raclissa ajuste sa prise sur la masse, relevant son bouclier. Elle plante son regard dans les pupilles noircies de la creature, prete a anticiper son mouvement.',
-  'Le choc des corps résonne sur les docks, dans des eclaboussures et des eclats de bois. Consciente de la puissance de la guerriere, la seconde abomination cherche l’angle mort de la guerrière. Raclissa doit surveiller les deux adversaires à la fois. Ses épaules se tendent et ses bottes glissent sur le bois détrempé.',
-  'Chaque mouvement lui coûte davantage qu’elle ne voudrait l’admettre. Du coin de l’oeil, elle apercoit Silal qui bondit haletante pour echapper de peu aux assauts de la troisieme abomination. Son arc est tendu, son regard tente de saisir une ouverture, tout en se camouflant derrière un panache d’embruns. Raclissa ne peut compter que sur des signes fugaces pour s’assurer que l’elfe resiste: une flèche, un cri, un mouvement aperçu du coin de l’œil.',
-  'Les abominations ont compris que leur nombre est leur meilleur avantage. Elles se gênent parfois, mais leurs mouvements se répondent avec une brutalité inquiétante, tentant de desequilibrer la guerriere. Raclissa pivote lentement, maintient sa posture sur ces planches de bois glissantes, consciente que son armure ne peut protéger tous ses flancs à la fois.',
-  'Le dernier coup porte a traverse de part en part son genou. Une douleur sourde remonte dans la jambe de Raclissa qui sert les dents pour ne pas faiblir. Il suffirait que les abominations voient cette faiblesse pour l’exploiter et renverse l’equilibre du combat. Raclissa sent que sa blessure demendera plusieurs semaines de repos mais elle tend ses muscles pour ne rien laisser paraitre.',
-  'Apres plusieurs assauts bloques, le bouclier pèse davantage, la poignée de sa masse devient glissante. Son epaule droite s’est deboitee sur le dernier assaut et reveille Raclissa a des lointaines memoires de la guerre. Le goût du sel se mêle à celui du sang dans sa bouche. Elle garde les yeux fixés sur les créatures, qui montrent des signes de fatigue. Cette vision lui redonne le coeur a l’ouvrage, et Raclissa lance l’offensive.',
-  'Le ponton gémit, puis grince, sous le tumulte et les frappes des adversaires. Des échardes sautent, les pieux d’amarrage vibrent. Une planche est projetee en l’air quand l’abomination cisaille le ponton la ou Raclissa se tenait quelques secondes auparavant. On apercoit l’eau noire clapote à travers les interstices et Raclissa doit regarder ou elle pose le pied, sentant le sol se dérober par instants. Les abominations, plus lourdes, sont parfaitement desequilibrees dans ce chaos, offrant a Silal des cibles de choix.',
-  'Une nouvelle rafale balaie le quai, soufflant l’odeur de char tumefiee des abominations vers le large. Raclissa serre les dents. La douleur irradie maintenant tout son corps. L’adrenaline, pourtant puissante chez l’orc, peine a reduire les sensations dans sa jambe. Son souffle est plus lourd, ses gestes moins amples, mais elle tient encore tete aux monstres, qui ont l’air tout a fait insensible a la douleur.',
-  'Les cris des passants se sont tus. Ils ont surement tous quitte le port a present. Il ne reste que le choc des coups, les grognements sourds de Raclissa et des créatures et le claquement des armes. Chaque seconde paraît s’étirer.',
-  'Raclissa pare de justesse une frappe fulgurante sur son flanc gauche mais son bras encaisse le choc. Profitant de la proximite de la creature, la guerrier passe son bras autour du cou de la bete, serre, prend une grande inspiration et donne un grand cou de tete dans sa face. Une gerbe de sang et des debris de dents sont projets sur plusieurs metres. Raclissa jubile avant de redonner un grand cou de front dans son adversaire.',
-  'Soudain, la masse lui glisse des mains. Raclissa tente de la rattraper mais offrirait une ouverture a l’abomination qui se prepare deja au prochain assaut. La guerriere se penche vers sa masse, feintant. Mais l’abomination, plus maligne, la prend a revers et vise le genou blesse de Raclissa. Raclissa a tout juste le temps de ramener sa jambe avant de refaire face a l’ennemi.',
-  'Essouflee, Raclissa ne pousse plus de grognements mais seulement des rales. Ses frappes sont affaiblies et semblent a peine venir a bout de l’abomination, qui n’en mene pas large, depenaillee, le bras brise formant un deuxieme coude. Raclissa entend a peine au-delà des pontons, des silhouettes armées commencent à se rassembler sur la rive.',
-  'La fatigue pèse maintenant sur tous les combattants. Raclissa a laisse tomber son bouclier, son epaule ne tenant plus, et tient a deux main sa masse d’arme dont elle percoit seulement maintenant le veritable poids. La rage de l’abomination n’est pas entamee, mais elle semble ne plus tenir debout. Au bout du quai, Raclissa voit les soldats de Denerim mettent leurs arbalètes en joue. Elle pensait s’en sortir toute seule. La douleur dans sa jambe met immediatement sa fierte de cote.'
+ 'Soudain, une des abominations se projette en avant, toutes griffes dehors. Raclissa n’avait pas anticipé une telle vitesse. La créature est déjà sur elle lorsque Raclissa ajuste sa prise sur la masse, relevant son bouclier. Elle plante son regard dans les pupilles noircies de la créature, prête à anticiper son mouvement.',
+  'Le choc des corps résonne sur les docks, dans des éclaboussures et des éclats de bois. Consciente de la puissance de la guerrière, la seconde abomination cherche l’angle mort de la guerrière. Raclissa doit surveiller les deux adversaires à la fois. Ses épaules se tendent et ses bottes glissent sur le bois détrempé.',
+  'Chaque mouvement lui coûte davantage qu’elle ne voudrait l’admettre. Du coin de l’œil, elle aperçoit Silal qui bondit haletante pour échapper de peu aux assauts de la troisième abomination. Son arc est tendu, son regard tente de saisir une ouverture, tout en se camouflant derrière un panache d’embruns. Raclissa ne peut compter que sur des signes fugaces pour s’assurer que l’elfe résiste : une flèche, un cri, un mouvement aperçu du coin de l’œil.',
+  'Les abominations ont compris que leur nombre est leur meilleur avantage. Elles se gênent parfois, mais leurs mouvements se répondent avec une brutalité inquiétante, tentant de déséquilibrer la guerrière. Raclissa pivote lentement, maintient sa posture sur ces planches de bois glissantes, consciente que son armure ne peut protéger tous ses flancs à la fois.',
+  'Le dernier coup porté a traversé de part en part son genou. Une douleur sourde remonte dans la jambe de Raclissa qui serre les dents pour ne pas faiblir. Il suffirait que les abominations voient cette faiblesse pour l’exploiter et renverser l’équilibre du combat. Raclissa sent que sa blessure demandera plusieurs semaines de repos, mais elle tend ses muscles pour ne rien laisser paraître.',
+  'Après plusieurs assauts bloqués, le bouclier pèse davantage, la poignée de sa masse devient glissante. Son épaule droite s’est déboîtée sur le dernier assaut et réveille chez Raclissa de lointaines mémoires de la guerre. Le goût du sel se mêle à celui du sang dans sa bouche. Elle garde les yeux fixés sur les créatures, qui montrent des signes de fatigue. Cette vision lui redonne du cœur à l’ouvrage, et Raclissa lance l’offensive.',
+  'Le ponton gémit, puis grince, sous le tumulte et les frappes des adversaires. Des échardes sautent, les pieux d’amarrage vibrent. Une planche est projetée en l’air quand l’abomination cisaille le ponton là où Raclissa se tenait quelques secondes auparavant. On aperçoit l’eau noire clapoter à travers les interstices et Raclissa doit regarder où elle pose le pied, sentant le sol se dérober par instants. Les abominations, plus lourdes, sont parfaitement déséquilibrées dans ce chaos, offrant à Silal des cibles de choix.',
+  'Une nouvelle rafale balaie le quai, soufflant l’odeur de chair tuméfiée des abominations vers le large. Raclissa serre les dents. La douleur irradie maintenant tout son corps. L’adrénaline, pourtant puissante chez l’orc, peine à réduire les sensations dans sa jambe. Son souffle est plus lourd, ses gestes moins amples, mais elle tient encore tête aux monstres, qui ont l’air tout à fait insensibles à la douleur.',
+  'Les cris des passants se sont tus. Ils ont sûrement tous quitté le port à présent. Il ne reste que le choc des coups, les grognements sourds de Raclissa et des créatures, et le claquement des armes. Chaque seconde paraît s’étirer.',
+  'Raclissa pare de justesse une frappe fulgurante sur son flanc gauche, mais son bras encaisse le choc. Profitant de la proximité de la créature, la guerrière passe son bras autour du cou de la bête, serre, prend une grande inspiration et donne un grand coup de tête dans sa face. Une gerbe de sang et des débris de dents sont projetés sur plusieurs mètres. Raclissa jubile avant de redonner un grand coup de front à son adversaire.',
+  'Soudain, la masse lui glisse des mains. Raclissa tente de la rattraper, mais offrirait une ouverture à l’abomination qui se prépare déjà au prochain assaut. La guerrière se penche vers sa masse, feintant. Mais l’abomination, plus maligne, la prend à revers et vise le genou blessé de Raclissa. Raclissa a tout juste le temps de ramener sa jambe avant de refaire face à l’ennemi.',
+  'Essoufflée, Raclissa ne pousse plus de grognements, mais seulement des râles. Ses frappes sont affaiblies et semblent à peine venir à bout de l’abomination, qui n’en mène pas large, dépenaillée, le bras brisé formant un deuxième coude. Raclissa entend à peine au-delà des pontons : des silhouettes armées commencent à se rassembler sur la rive.',
+  'La fatigue pèse maintenant sur tous les combattants. Raclissa a laissé tomber son bouclier, son épaule ne tenant plus, et tient à deux mains sa masse d’arme dont elle perçoit seulement maintenant le véritable poids. La rage de l’abomination n’est pas entamée, mais elle semble ne plus tenir debout. Au bout du quai, Raclissa voit les soldats de Dénérim mettre leurs arbalètes en joue. Elle pensait s’en sortir toute seule. La douleur dans sa jambe met immédiatement sa fierté de côté.',
 ];
 
 let S = null;
@@ -221,7 +219,7 @@ function showOutcome({ tone = 'miss', badge = 'RÉSULTAT', title, text, meta = '
 
   const list = buttonsList.length ? buttonsList : [{
     title: 'Poursuivre vers l’assaut ennemi',
-    sub: 'Passer au tour des créatures (Espace)',
+    sub: 'Insensibles à la fatigue, les abominations lancent leur offensive.',
     run: () => { hideOutcome(); enemyPhaseStart(); }
   }];
 
@@ -307,14 +305,14 @@ function render() {
   }).join('');
 
   $('silalStatus').textContent = S.silal.hp <= 0
-    ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Silal n’a plus de PV : Abomination III se tourne vers Raclissa.`
+    ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Du coin de l’oeil, Raclissa voit Silal essuyer une frappe terrible avant de tomber, inconsciente, sur les docks. Satisfaite, Abomination III se tourne alors vers Raclissa.`
     : S.silal.status === 'combat'
-      ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle retient la troisième abomination sur le ponton voisin.`
+      ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle esquive les assauts de la troisième abomination sur le ponton voisin, cherchant une ouverture pour tirer.`
       : S.silal.status === 'air'
-        ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle a pris de la hauteur et cherche une ligne de tir.`
+        ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle est remontée sur les docks et cherche une ligne de tir.`
         : S.silal.status === 'fallen'
           ? `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Silal a perdu pied et se remet difficilement de sa chute.`
-          : `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Elle fait face aux créatures.`;
+          : `Armure ${S.silal.armor} · Attaque ${S.silal.attackDamage} — Les créatures, trop lentes, parviennent difficilement à atteindre l’elfe.`;
   $('silalBar').style.width = `${(S.silal.hp / S.silal.max) * 100}%`;
 
   $('combatFlags').innerHTML = [
@@ -339,7 +337,7 @@ function finish(text, endSceneImg = null, subtitle = 'Fin de l’aventure') {
   hideOutcome();
   $('actionsSection').classList.add('hidden');
 
-  const bardText = `Votre aventure épique sur les docks de Denerim a été consignée par un barde renommé dans les chroniques du royaume — l’enregistrement de la partie est sauvegardé.`;
+  const bardText = `Votre aventure épique sur les docks de Denerim a été consignée par un barde renommé dans les chroniques du royaume — Veuillez télécharger l’enregistrement de la partie et me l’envoyer.`;
   log('Fin du chapitre', `${text} (${bardText})`);
 
   document.querySelector('.scene-panel').classList.add('finished-light');
@@ -356,16 +354,16 @@ function unconscious() {
   S.hero.unconscious = true;
   S.silal.status = 'takes_over';
   finish(
-    'Raclissa a épuisé tous ses points de vie et s’effondre sur les quais de Denerim. Le chapitre s’achève dans le fracas de la tempête.',
+    'Raclissa essuit de plein fouet une frappe de l’abomination, qui enfonce ses griffes dans son flanc gauche. Raclissa s’effondre sur les quais de Denerim dans un fracas de métal et de sang chaud. Le chapitre s’achève ici.',
     SCENE_IMG.raclissaEnd,
-    'Raclissa tombe au terme d’un combat acharné'
+    'La nuit se fait, tandis que Raclissa tombe dans l’inconscience au terme d’un combat acharné.'
   );
 }
 
 function triggerAllAbosDefeatedEnd() {
   const endText = S.pontoon.broken && S.lastKilledInWater
-    ? 'Raclissa abat la dernière abomination dans l’eau glacée : la menace est anéantie et la victoire appartient aux héros sur les docks de Denerim.'
-    : 'Toutes les abominations sont vaincues ! Raclissa tient encore debout sur les docks de Denerim tandis que la menace est anéantie.';
+    ? 'Raclissa abat la dernière abomination à mains nues dans l’eau glacée : le calme revient sur les docks de Denerim.'
+    : 'Ces abominations sont vaincues ! Raclissa, éreintée mais encore debout, se fait un garrot de fortune au genou. Elle entend des esprits continuer leur assaut sur les docks. La menace n’est pas complétement anéantie.';
   finish(endText, SCENE_IMG.allAbosDeadEnd, 'Victoire sur les docks de Denerim');
 }
 
@@ -407,7 +405,7 @@ function breakPontoon() {
   S.pontoon.broken = true;
   S.hero.inWater = true;
   S.enemies.filter(e => e.alive).forEach(e => e.location = 'water');
-  const text = `Dans un fracas assourdissant, les docks s’effondrent sous le poids des combattants. Les madriers cèdent, les chaînes se tendent et chacun plonge dans l’eau glacée : les abominations dans l’eau perdent ${RULES.waterArmorLoss} d’armure et les dégâts d’attaque ne diminuent que de ${RULES.waterPenalty} points.`;
+  const text = `Dans un fracas assourdissant, les docks s’effondrent sous le poids des combattants. Les madriers cèdent, les chaînes se tendent et Raclissa, comme son assaillant, plongent dans l’eau glacée.`;
   log('Les docks s’effondrent', text);
   story(text, 'Les pontons cèdent et plongent le combat dans l’eau', 'LES DOCKS S’EFFONDRENT', SCENE_IMG.collapse);
   render();
@@ -416,7 +414,7 @@ function breakPontoon() {
 function showDockCollapseScreen(afterCollapseRun) {
   breakPontoon();
   render();
-  const collapseText = `Sous le choc de la frappe, les madriers cèdent et les docks s’effondrent dans l’eau glacée. Les combattants basculent dans les flots : les abominations perdent ${RULES.waterArmorLoss} d’armure dans l’eau et les pénalités de dégâts d’attaque sont limitées à ${RULES.waterPenalty} points.`;
+  const collapseText = `Raclissa se remet rapidement sur pied, l’eau est peu profonde. Les abominations, elles, perdent ${RULES.waterArmorLoss} d’armure dans l’eau. Les pénalités de dégâts d’attaque affectant les combattants sont limitées à ${RULES.waterPenalty} points.`;
   showOutcome({
     tone: 'crit',
     badge: 'EFFONDREMENT DES DOCKS',
@@ -426,7 +424,7 @@ function showDockCollapseScreen(afterCollapseRun) {
     sceneImg: SCENE_IMG.collapse,
     buttonsList: [{
       title: 'Poursuivre dans l’eau',
-      sub: 'Continuer vers l’assaut ennemi (Espace)',
+      sub: 'Continuer vers l’assaut ennemi',
       run: () => {
         hideOutcome();
         afterCollapseRun();
@@ -446,14 +444,14 @@ function posture() {
   clearNotice();
   story(
     'Raclissa plante ses bottes sur les planches humides et jauge les deux silhouettes qui avancent vers elle. Son corps est encore engourdi par le portail : il lui faut choisir comment répartir ses forces avant que l’orage n’éclate pleinement.',
-    'Raclissa choisit sa posture avant l’assaut',
+    'Raclissa choisit la posture à adopter pendant l’assaut',
     'CHOIX DE POSTURE',
     SCENE_IMG.firstScene
   );
   buttons([
     {
       title: 'Posture défensive',
-      sub: 'Armure 42 · encaisser et détourner les assauts',
+      sub: 'Armure +6 · Raclissa serre son bouclier contre elle; elle pourra encaisser plus facilement les assauts mais le combat durera plus longtemps.',
       run: () => {
         S.posture = 'defensive';
         S.hero.armor = 42;
@@ -463,11 +461,11 @@ function posture() {
     },
     {
       title: 'Posture offensive',
-      sub: `Armure 36 · +${RULES.offensiveBonus} aux dégâts d’attaque`,
+      sub: `+${RULES.offensiveBonus} aux dégâts d’attaque · Raclissa est plus souple sur ses appuis et se tient prête a un comabt plus agressif, réduisant son endurance.`,
       run: () => {
         S.posture = 'offensive';
         S.hero.armor = 36;
-        log('Posture', `Raclissa adopte une posture offensive : armure 36 et +${RULES.offensiveBonus} aux dégâts d’attaque.`);
+        log('Posture', `Raclissa adopte une posture offensive : +${RULES.offensiveBonus} aux dégâts d’attaque.`);
         tensionBuildUp();
       }
     }
@@ -478,12 +476,12 @@ function posture() {
 function tensionBuildUp() {
   S.phase = 'tension';
   clearNotice();
-  const text = 'La tension monte sur les quais de Denerim. Les abominations s’immobilisent un instant dans l’ombre des entrepôts, leurs épaules tressautant tandis que le vent rabat la pluie sur les planches. Aucune créature n’attaque encore : le silence qui précède la tempête pèse sur chaque souffle.';
+  const text = 'L’instant s’étire. Les amarres des bateaux alentours grincent, les cris des dernières mouettes qui s’arrachent aux toits et la sensation des docks qui vibrent sous ses bottes. Elle entend les cris étouffés des passants qui fuient à la vue des esprits. Il va falloir faire vite. Son souffle reste court depuis le passage du portail, et la compétition endiablée dans l’arène de Dénérim dans la matinée lui a laissé des séquelles. Déterminée, elle rassemble pourtant ses forces, tandis que les silhouettes difformes des abominations se raidissent avant l’assaut.';
   log('Montée de la tension', text);
-  story(text, 'La tension monte avant le premier choc', 'TENSION SUR LES DOCKS', SCENE_IMG.firstScene);
+  story(text, 'La tension monte', 'LE CALME AVANT LA TEMPETE', SCENE_IMG.firstScene);
   buttons([{
-    title: 'Affronter le premier choc',
-    sub: 'Début du round 1 · les hostilités s’ouvrent (Espace)',
+    title: 'Lancer les hostilités',
+    sub: 'Début du round 1',
     run: () => startFight()
   }]);
   render();
@@ -494,7 +492,7 @@ function startFight() {
   S.round = 1;
   clearNotice();
   story(
-    'La pluie redouble sur les docks de Denerim. Raclissa lève sa masse et son bouclier tandis que les premières silhouettes se profilent sur le ponton. Sur le quai voisin, Silal ajuste déjà son arc.',
+    'Soudain, une des abominations se projette en avant, toutes griffes dehors. Raclissa n’avait pas anticipé une telle vitesse. La créature est déjà sur elle lorsque Raclissa ajuste sa prise sur la masse, relevant son bouclier. Elle plante son regard dans les pupilles noircies de la créature, prête à anticiper son mouvement.',
     'Le combat s’engage sur les docks',
     'TOUR DE RACLISSA',
     SCENE_IMG.combat
@@ -502,7 +500,7 @@ function startFight() {
   log('Début du combat', 'Le combat commence au round 1 sur les docks de Denerim.');
   buttons([{
     title: 'Agir avec Raclissa',
-    sub: 'Choisir la prochaine manœuvre de Raclissa (Espace)',
+    sub: 'Choisir la prochaine manœuvre de Raclissa',
     run: () => heroTurn(SCENE_IMG.combat)
   }]);
   render();
@@ -526,12 +524,12 @@ function rollWithReroll(label, base, resolve) {
 function discoverPlexus() {
   if (S.flags.plexus) return;
   const d = die(), ok = d < S.hero.stats.Sagesse;
-  log('Observation', 'Dans le tumulte, Raclissa cherche instinctivement une faiblesse : D20 ' + d + ' contre Sagesse 2 — ' + (ok ? 'réussite' : 'échec') + '.', { die: d, stat: 'Sagesse', target: 2, success: ok });
+  log('Observation', 'Dans le tumulte, Raclissa cherche instinctivement une faiblesse chez son adversaire : D20 ' + d + ' contre Sagesse 2 — ' + (ok ? 'réussite' : 'échec') + '.', { die: d, stat: 'Sagesse', target: 2, success: ok });
   if (ok) {
     S.flags.plexus = true;
     const e = alive().find(x => x.location === 'raclissa' || x.location === 'water');
     if (e) e.weakpoint = true;
-    queueTurnNotice('Au détour d’un mouvement, Raclissa aperçoit une zone vulnérable au niveau du plexus. L’option « Viser le plexus » est désormais disponible.');
+    queueTurnNotice('Au détour d’un mouvement, Raclissa aperçoit un renfoncement vulnérable au niveau du plexus de l’abomination. L’option « Viser le plexus » est désormais disponible.');
   }
 }
 
@@ -584,12 +582,12 @@ function heroTurn(overrideImg = null) {
   if (canRaclissaHoldForSilal()) {
     const holdDamage = S.silal.attackDamage + RULES.holdSilalDamageBonus;
     opts.push({
-      title: 'Bloquer et exposer à Silal',
+      title: 'Bloquer et exposer l’abomination à Silal',
       sub: `Une seule abomination face à Raclissa · Silal +${RULES.holdSilalDamageBonus} dégâts (Attaque ${holdDamage})`,
       run: chooseBlockTarget
     });
   }
-  opts.push({ title: 'Fuir', sub: 'Raclissa s’échappe ; Silal reste seule face aux créatures', run: flee });
+  opts.push({ title: 'Fuir', sub: 'Au bord de la syncope, Raclissa renonce, laisse tomber sa masse et s’échappe du combat en courant sur les quais, laissant les créatures derrière elle', run: flee });
 
   buttons(opts);
   render();
@@ -654,9 +652,9 @@ function blockAndExposeToSilal(e) {
 
   const text = shot.hit
     ? (!e.alive
-      ? `Raclissa maintient fermement ${e.name} : la flèche de Silal (+${RULES.holdSilalDamageBonus} dégâts d’attaque) achève la créature (-${shot.dmg} PV).`
-      : `Raclissa bloque ${e.name} et offre une ouverture à Silal (+${RULES.holdSilalDamageBonus} dégâts d’attaque). La flèche frappe durement (-${shot.dmg} PV), et ${e.name} reste face à Raclissa.`)
-    : `Raclissa maintient ${e.name}, mais le tir de Silal (${shot.total}) est arrêté par l’armure (${shot.armor}). ${e.name} reste face à Raclissa.`;
+      ? `Raclissa maintient fermement ${e.name} : la flèche de Silal (+${RULES.holdSilalDamageBonus} dégâts d’attaque) perce le crane de la créature, l’achevant sur le coup (-${shot.dmg} PV).`
+      : `Raclissa bloque ${e.name} et offre une ouverture à Silal, qui tire (+${RULES.holdSilalDamageBonus} dégâts d’attaque). La flèche s’enfonce dans la chair de la bête, arrachant un hurlement (-${shot.dmg} PV).`)
+    : `Raclissa maintient ${e.name}, mais le tir de Silal (${shot.total}) est arrêté par l’armure de la bête (${shot.armor}).`;
 
   log('Bloquer et exposer à Silal', `${shot.summary} ${text}`, { target: e.id, damage: shot.dmg, boostedAttack, remainedInFight: e.alive });
   render();
@@ -664,7 +662,7 @@ function blockAndExposeToSilal(e) {
   const nextButtons = allDeadNow
     ? [{
         title: 'Voir la fin de l’aventure',
-        sub: 'La dernière abomination est tombée sous le tir de Silal (Espace)',
+        sub: 'La dernière abomination est tombée sous un tir majestueux de Silal, traversant l’oeil de l’abomination.',
         run: () => {
           hideOutcome();
           triggerAllAbosDefeatedEnd();
@@ -672,7 +670,7 @@ function blockAndExposeToSilal(e) {
       }]
     : [{
         title: 'Poursuivre vers l’assaut ennemi',
-        sub: 'Passer au tour des créatures (Espace)',
+        sub: 'Passer au tour des créatures',
         run: () => { hideOutcome(); enemyPhaseStart(); }
       }];
 
@@ -692,7 +690,7 @@ function submergeAndFinish(e) {
   testStat('Force', `Raclissa bondit dans l’eau et plaque ${e.name} sous la surface`, (okForce, dForce) => {
     render();
     if (!okForce) {
-      const text = `Raclissa s’élance dans l’eau noire pour plaquer ${e.name} sous la surface, mais la créature se dégage d’un coup de reins brutal. Raclissa boit la tasse et perd l’avantage.`;
+      const text = `Raclissa s’élance dans l’eau noire pour maintenir ${e.name} sous la surface, mais la créature se dégage d’un coup de reins brutal, projetant l’orcque dans l’eau. Raclissa boit la tasse et perd l’avantage.`;
       log('Maintien sous l’eau (Force)', `Échec (D20 ${dForce} ≥ 16). ${text}`);
       showOutcome({
         tone: 'miss',
@@ -711,7 +709,7 @@ function submergeAndFinish(e) {
       render();
 
       if (okCharisma) {
-        const text = `Sous le regard des docks en ruine, Raclissa maintient ${e.name} sous l’eau, l’achève avec un panache saisissant et se redresse dans l’écume en triomphatrice.`;
+        const text = `Sous le regard des docks en ruine, Raclissa maintient ${e.name} sous l’eau, lui brisant le cou avec un panache saisissant et se redresse dans l’écume en triomphatrice.`;
         log('Achèvement épique (Charisme)', `Réussite (D20 ${dCharisma} < 4). ${text}`);
         showOutcome({
           tone: 'crit',
@@ -722,7 +720,7 @@ function submergeAndFinish(e) {
           sceneImg: lastStrikeImg,
           buttonsList: [{
             title: 'Conclure l’aventure',
-            sub: 'Découvrir l’issue de l’aventure (Espace)',
+            sub: 'Découvrir l’issue de l’aventure',
             run: () => {
               hideOutcome();
               triggerAllAbosDefeatedEnd();
@@ -730,7 +728,7 @@ function submergeAndFinish(e) {
           }]
         });
       } else {
-        const text = `Raclissa parvient à maintenir ${e.name} sous l’eau et l’achève sans ménagement dans le tumulte, mais le geste manque d’éclat : elle émerge, trempée et haletante, sans un regard des spectateurs.`;
+        const text = `Raclissa parvient à maintenir ${e.name} sous l’eau et lui briser difficilement le cou dans le tumulte des vagues, mais le geste manque d’éclat : elle émerge, trempée et haletante mais victorieuse.`;
         log('Achèvement sans éclat (Charisme)', `Échec (D20 ${dCharisma} ≥ 4). ${text}`);
         showOutcome({
           tone: 'hit',
@@ -780,7 +778,7 @@ function heroAttack(e, aim = false) {
   const beat = nextBeat();
   story(
     beat,
-    aim ? `Raclissa vise le plexus de ${e.name}` : `Raclissa frappe ${e.name} de sa masse`,
+    aim ? `Raclissa vise le plexus de ${e.name}` : `Raclissa tente d’enfoncer sa masse dans le thorax de ${e.name}`,
     'ATTAQUE DE RACLISSA'
   );
   log('Description de scène', beat);
@@ -811,7 +809,7 @@ function heroAttack(e, aim = false) {
       tone = 'miss';
       badge = 'COUP MANQUÉ';
       title = 'Attaque manquée';
-      result = `L’attaque (${total}) est inférieure à l’armure de ${e.name} (${armor}) : le coup rate sa cible sans faire perdre le tour suivant.`;
+      result = `L’attaque (${total}) est inférieure à l’armure de ${e.name} (${armor}) : le coup rate sa cible.`;
     } else if (aim) {
       dmg = e.hp;
       sceneImg = registerEnemyDeath(e, wasInWater);
@@ -819,7 +817,7 @@ function heroAttack(e, aim = false) {
       tone = 'crit';
       badge = 'FRAPPE AU PLEXUS · MORT IMMÉDIATE';
       title = `${e.name} est abattue sur le coup !`;
-      result = `Raclissa enfonce sa frappe au cœur du plexus découvert : ${e.name} meurt immédiatement.`;
+      result = `Raclissa enfonce sa frappe au cœur du plexus découvert : ${e.name} meurt immédiatement dans un hurlement puissant et terrible.`;
     } else {
       const isCrit = roll === 20 || total >= armor + 10;
       dmg = isCrit ? 2 : 1;
@@ -837,7 +835,7 @@ function heroAttack(e, aim = false) {
         title = 'Frappe dévastatrice !';
         e.weakpoint = true;
         S.flags.plexus = true;
-        result = `Coup critique de Raclissa ! ${e.name} perd ${dmg} PV et son plexus est mis à nu.`;
+        result = `Coup critique de Raclissa ! ${e.name} perd ${dmg} PV: la frappe puissante arrache un épais morceau d’armure de l’abomination, dévoilant une zone vulnérable.`;
         if (e.alive) {
           e.skip = Math.max(e.skip, 1);
           result += ' La créature chancelle et perdra son prochain tour.';
@@ -869,7 +867,7 @@ function heroAttack(e, aim = false) {
         sceneImg,
         buttonsList: [{
           title: 'Voir la fin de l’aventure',
-          sub: 'Découvrir la conclusion sur les docks de Denerim (Espace)',
+          sub: 'Découvrir la conclusion sur les docks de Denerim',
           run: () => {
             hideOutcome();
             triggerAllAbosDefeatedEnd();
@@ -891,7 +889,7 @@ function heroAttack(e, aim = false) {
       sceneImg,
       buttonsList: [{
         title: docksWillCollapse ? 'Voir les docks s’effondrer' : 'Poursuivre vers l’assaut ennemi',
-        sub: docksWillCollapse ? 'L’impact fait céder les planches (Espace)' : 'Passer à la riposte des abominations (Espace)',
+        sub: docksWillCollapse ? 'L’impact fait céder les planches' : 'Passer à la riposte des abominations',
         run: () => {
           hideOutcome();
           if (docksWillCollapse) {
@@ -918,7 +916,7 @@ function enemyPhaseStart() {
     render();
     buttons([{
       title: 'Poursuivre vers l’assaut ennemi',
-      sub: 'Laisser agir les abominations (Espace)',
+      sub: 'Laisser agir les abominations',
       run: () => {
         S.enemyQueue = [foe('A1'), foe('A2'), foe('A3')].filter(e => e.alive);
         S.enemyQueueIndex = 0;
@@ -948,11 +946,11 @@ function enemyAction() {
     const wasInWater = e.location === 'water' && !S.pontoon.broken;
     if (wasInWater && e.skip === 0) e.location = e.waterReturnLocation || 'raclissa';
     const t = wasInWater
-      ? `${e.name}, dans l’eau, se débat et perd ce tour (encore ${e.skip} tour(s) perdu(s)).`
+      ? `${e.name}, dans l’eau, se débat et peine à remonter sur les docks. Elle perd ce tour (encore ${e.skip} tour(s) perdu(s)).`
       : `${e.name} vacille, incapable de reprendre son assaut. Elle perd cette action (encore ${e.skip} tour(s) perdu(s)).`;
     story(t, `${e.name} perd son action ce tour-ci`, 'TOUR DES ABOMINATIONS', activeImg);
     notice(t); log('Tour perdu', t, { target: e.id, climbsBack: wasInWater, remainingSkip: e.skip }); render();
-    buttons([{ title: 'Poursuivre', sub: 'Passer à l’action ennemie suivante (Espace)', run: () => { S.enemyQueueIndex++; enemyAction(); } }]);
+    buttons([{ title: 'Poursuivre', sub: 'Passer à l’action ennemie suivante', run: () => { S.enemyQueueIndex++; enemyAction(); } }]);
     return;
   }
 
@@ -1000,16 +998,16 @@ function enemyAttack(e, activeImg = SCENE_IMG.enemyTurn) {
   } else if (S.hero.fallen && e.id === 'A2') {
     damage = (total >= armor + 10 || d === 20) ? 2 : 1;
     S.hero.hp = Math.max(0, S.hero.hp - damage);
-    result = `Raclissa est au sol : elle ne peut lever son bouclier. Elle perd ${damage} PV.`;
+    result = `Raclissa est au sol et ne parvient pas parer correctement. Elle perd ${damage} PV.`;
     S.hero.fallen = false;
     if (S.hero.hp <= 0) { unconscious(); return; }
   } else if (total < armor) {
-    result = `L’assaut (${total}) est inférieur à l’armure de Raclissa (${armor}) : la créature manque son coup.`;
+    result = `L’assaut (${total}) est inférieur à l’armure de Raclissa (${armor}) : Raclissa place son bouclier pour devier le coup puissant de la créature.`;
   } else {
     damage = (total >= armor + 10 || d === 20) ? 2 : 1;
     S.hero.hp = Math.max(0, S.hero.hp - damage);
     result = `Raclissa perd ${damage} PV.`;
-    if (d === 20) { S.hero.inWater = true; result += ' Le coup critique la projette dans l’eau.'; }
+    if (d === 20) { S.hero.inWater = true; result += ' Le coup critique la projette en arrière.'; }
     if (S.hero.hp <= 0) { unconscious(); return; }
   }
 
@@ -1029,7 +1027,7 @@ function endEnemyRound() {
 
   if (S.hero.rage > 0) {
     S.hero.rage--;
-    if (S.hero.rage === 0) queueTurnNotice('La rage orque retombe. Les muscles de Raclissa tremblent sous l’effort.');
+    if (S.hero.rage === 0) queueTurnNotice('La rage orque retombe. Les muscles de Raclissa tremblent sous l’effort et l’adrenaline.');
   }
 
   if (S.round >= RULES.armyRound && !S.flags.army) {
@@ -1038,8 +1036,8 @@ function endEnemyRound() {
     if (target) {
       const shot = rollAgainstArmor('Soldats de Denerim (arbalètes)', RULES.soldierAttackDamage, target);
       const armyMsg = shot.hit
-        ? `Au 12e round, les soldats de Denerim tirent à l’arbalète (${shot.summary}) et infligent ${shot.dmg} PV à ${target.name}.`
-        : `Au 12e round, les soldats de Denerim tirent à l’arbalète (${shot.summary}) mais manquent ${target.name}.`;
+        ? `Les soldats de Denerim, positionnés sur les quais, visent les abominations à l’arbalète (${shot.summary}) et infligent ${shot.dmg} PV à ${target.name}.`
+        : `Les soldats de Denerim, positionnés sur les quais, tirent à l’arbalète (${shot.summary}) mais manquent ${target.name}.`;
       log('Tir d’arbalète des soldats (Round 12)', armyMsg, { target: target.id, damage: shot.dmg, roll: shot.total, armor: shot.armor });
       queueTurnNotice(armyMsg);
       if (checkWin()) return;
@@ -1052,8 +1050,8 @@ function endEnemyRound() {
       const shot = rollAgainstArmor('Silal', S.silal.attackDamage, e);
       S.flags.silalSupportUsed = true;
       const silalMsg = shot.hit
-        ? `Silal décoche une flèche (${shot.summary}) et inflige ${shot.dmg} PV à ${e.name}.`
-        : `Silal décoche une flèche (${shot.summary}) sans entamer ${e.name}.`;
+        ? `Silal trouve une ouverture, décoche une flèche perforante (${shot.summary}) et inflige ${shot.dmg} PV à ${e.name}.`
+        : `Silal peine à trouver une ouverture, décoche une flèche (${shot.summary}) sans entamer ${e.name}.`;
       log('Attaque de Silal', silalMsg, { target: e.id, damage: shot.dmg, roll: shot.total, armor: shot.armor });
       queueTurnNotice(silalMsg);
       if (checkWin()) return;
@@ -1072,10 +1070,10 @@ function rage() {
   const atkBonus = heroAttackDamageBonus();
 
   const text = S.posture === 'offensive'
-    ? `Un grondement sourd monte de la poitrine de Raclissa. Déjà en posture offensive (+${RULES.offensiveBonus} dégâts), elle ajoute la protection de la rage orque (+${RULES.rageArmorBonus} armure → Armure ${newArmor}) sans cumuler un second bonus de dégâts d’attaque pendant 3 rounds.`
+    ? `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc qui fige ses opposants. Déjà en posture offensive (+${RULES.offensiveBonus} dégâts), la rage orque lui offre plus de résistance (+${RULES.rageArmorBonus} armure → Armure ${newArmor}) pendant 3 rounds.`
     : S.posture === 'defensive'
-      ? `Un grondement sourd monte de la poitrine de Raclissa. Déjà en posture défensive (Armure ${newArmor}), elle ajoute la férocité de la rage orque (+${RULES.rageBonus} dégâts d’attaque) sans cumuler un second bonus d’armure pendant 3 rounds.`
-      : `Un grondement sourd monte de la poitrine de Raclissa. Son armure passe à ${newArmor} et ses frappes gagnent +${RULES.rageBonus} dégâts d’attaque pendant 3 rounds.`;
+      ? `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc qui fige ses opposants. Déjà en posture défensive (Armure ${newArmor}), elle ajoute la férocité de la rage orque (+${RULES.rageBonus} dégâts d’attaque) pendant 3 rounds.`
+      : `Un grondement sourd monte de la poitrine de Raclissa, qui lance un hurlement orc qui fige ses opposants. Son armure passe à ${newArmor} et ses frappes gagnent +${RULES.rageBonus} dégâts d’attaque pendant 3 rounds.`;
 
   log('Rage orque', text);
   story(text, 'Raclissa libère sa rage orque', 'RAGE ORQUE', SCENE_IMG.orcRage);
@@ -1089,7 +1087,7 @@ function rage() {
     sceneImg: SCENE_IMG.orcRage,
     buttonsList: [{
       title: 'Subir l’assaut des abominations',
-      sub: 'Passer au tour ennemi (Espace)',
+      sub: 'Passer au tour ennemi',
       run: () => { hideOutcome(); enemyPhaseStart(); }
     }]
   });
@@ -1099,7 +1097,7 @@ function attractThird() {
   S.flags.attracted = true;
   const a3 = foe('A3');
   if (a3 && a3.alive) a3.location = S.pontoon.broken ? 'water' : 'raclissa';
-  const text = 'Raclissa provoque Abomination III avec un défi cinglant et frappe son bouclier. La créature abandonne Silal, pivote vers la guerrière et s’avance vers elle : Silal respire, mais Raclissa affrontera désormais une menace supplémentaire.';
+  const text = 'Raclissa provoque Abomination III avec un défi cinglant et frappe son bouclier. La créature abandonne Silal, pivote vers la guerrière et se rue vers elle. Silal peut souffler, mais Raclissa affrontera désormais une menace supplémentaire.';
   log('Provocation', 'Raclissa attire la troisième abomination à elle.');
   story(text, 'Raclissa provoque Abomination III', 'PROVOCATION', SCENE_IMG.orcTaunt);
   render();
@@ -1112,7 +1110,7 @@ function attractThird() {
     sceneImg: SCENE_IMG.orcTaunt,
     buttonsList: [{
       title: 'Affronter la riposte ennemie',
-      sub: 'Passer au tour ennemi (Espace)',
+      sub: 'Passer au tour ennemi',
       run: () => { hideOutcome(); enemyPhaseStart(); }
     }]
   });
@@ -1143,7 +1141,7 @@ function pushIntoWater(e) {
         sceneImg: SCENE_IMG.pushWater
       });
     } else {
-      const text = `La créature ancre ses griffes et résiste. Raclissa ne parvient pas à la faire basculer.`;
+      const text = `La créature résiste a la frappe de Raclissa, qui ne parvient pas à la faire basculer.`;
       log('Manœuvre échouée', text);
       showOutcome({
         tone: 'miss',
@@ -1173,7 +1171,7 @@ function begin() {
   document.querySelector('.scene-panel').classList.remove('finished-light');
   $('resultPanel').classList.remove('finished-light');
   S = fresh(($('playerName').value || 'Joueur').trim());
-  log('Début', 'À Denerim, Raclissa affronte deux abominations sur un ponton tandis que Silal retient une troisième créature.');
+  log('Début', 'À Denerim, Raclissa et Silal affrontent trois abominations colossales.');
   $('intro').classList.add('hidden');
   $('battle').classList.remove('hidden');
   $('resultPanel').classList.add('hidden');
